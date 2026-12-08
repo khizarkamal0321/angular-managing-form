@@ -10,7 +10,10 @@ import { FormsModule, NgForm } from '@angular/forms';
 })
 export class LoginComponent {
   onSubmit(loginForm: NgForm) {
-    console.log('Form submitted');
-    console.log(loginForm);
+    const enteredEmail = loginForm.form.value.email;
+    const enteredPassword = loginForm.form.value.password;
+    console.log('Form submitted', loginForm);
+    console.log(enteredEmail);
+    console.log(enteredPassword);
   }
 }
